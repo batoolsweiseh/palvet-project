@@ -1,0 +1,276 @@
+/* AdoptionMatch Component Styles - PalVet Identity - Modern RTL Layout */
+
+.adoption-match-container {
+    width: 100%;
+    margin: 1.5rem 0;
+    position: relative;
+    animation: slideInUp 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Badge Styling */
+.adoption-match-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 1rem;
+    color: white;
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border-radius: 15px 15px 0 0;
+    position: relative;
+    margin-bottom: -1px;
+    z-index: 1;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    animation: badgeAppear 0.5s ease-out both;
+}
+
+.match-green {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    box-shadow: 0 4px 6px rgba(16, 185, 129, 0.2);
+}
+
+.fallback-blue {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    box-shadow: 0 4px 6px rgba(59, 130, 246, 0.2);
+}
+
+@keyframes badgeAppear {
+    from {
+        transform: translateY(10px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.adoption-match-badge svg {
+    color: #fbbf24;
+    animation: starRotate 3s ease-in-out infinite;
+}
+
+@keyframes starRotate {
+
+    0%,
+    100% {
+        transform: rotate(0deg) scale(1);
+    }
+
+    50% {
+        transform: rotate(15deg) scale(1.1);
+    }
+}
+
+/* Card Styling */
+.adoption-match-card {
+    background: white;
+    border-radius: 20px;
+    /* Special radius for the top corner where badge joins */
+    border-top-right-radius: 0;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    border: 1px solid #e5e7eb;
+    display: flex;
+    min-height: 180px;
+    position: relative;
+}
+
+[dir="rtl"] .adoption-match-card {
+    border-top-right-radius: 0;
+    border-top-left-radius: 20px;
+}
+
+.adoption-match-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border-color: #10b981;
+}
+
+/* Image Section - Right Side */
+.adoption-match-image-wrapper {
+    position: relative;
+    width: 220px;
+    height: 100%;
+    flex-shrink: 0;
+    overflow: hidden;
+    background: #f3f4f6;
+}
+
+.adoption-match-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.adoption-match-card:hover .adoption-match-image {
+    transform: scale(1.1);
+}
+
+/* Content Section - Left Side (in RTL) */
+.adoption-match-content {
+    flex-grow: 1;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.8rem;
+    text-align: right;
+}
+
+.adoption-match-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.adoption-match-title {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #111827;
+    margin: 0;
+}
+
+.adoption-match-species {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    background: #f0fdf4;
+    color: #059669;
+    padding: 0.3rem 0.8rem;
+    border-radius: 10px;
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.adoption-match-details {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.adoption-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: #6b7280;
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 0.9rem;
+}
+
+.adoption-detail-item svg {
+    color: #10b981;
+}
+
+.adoption-match-reason {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: #f9fafb;
+    padding: 0.8rem 1rem;
+    border-radius: 12px;
+    border: 1px solid #f3f4f6;
+    margin-top: 0.5rem;
+}
+
+.reason-icon {
+    font-size: 1.25rem;
+    filter: drop-shadow(0 0 5px rgba(251, 191, 36, 0.2));
+}
+
+.reason-text {
+    font-family: 'Readex Pro', sans-serif;
+    font-size: 0.95rem;
+    color: #374151;
+    margin: 0;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+/* Skeleton */
+.adoption-match-skeleton {
+    width: 100%;
+    margin: 1.5rem 0;
+}
+
+.skeleton-badge {
+    width: 120px;
+    height: 35px;
+    background: #e5e7eb;
+    border-radius: 15px 15px 0 0;
+    margin-bottom: -1px;
+}
+
+.skeleton-content {
+    background: white;
+    border-radius: 20px;
+    border-top-right-radius: 0;
+    height: 180px;
+    display: flex;
+    border: 1px solid #e5e7eb;
+}
+
+.skeleton-image {
+    width: 220px;
+    height: 100%;
+    background: #f3f4f6;
+}
+
+.skeleton-text {
+    flex-grow: 1;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.skeleton-line {
+    height: 20px;
+    background: #f3f4f6;
+    border-radius: 6px;
+}
+
+.skeleton-line.short {
+    width: 60%;
+}
+
+/* Mobile Optimization */
+@media (max-width: 768px) {
+    .adoption-match-card {
+        flex-direction: column-reverse;
+        height: auto;
+    }
+
+    .adoption-match-image-wrapper {
+        width: 100%;
+        height: 200px;
+    }
+
+    .adoption-match-content {
+        padding: 1.25rem;
+    }
+
+    .adoption-match-details {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+}

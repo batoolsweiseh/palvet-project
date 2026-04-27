@@ -1,0 +1,35 @@
+{
+    "1715432100000": {
+        "basicInfo": {
+            "microchipId": "987654321098765",
+            "bloodType": "DEA 1.1",
+            "weight": "25",
+            "color": "ذهبي",
+            "distinguishingMarks": "ندبة صغيرة خلف الأذن اليسرى"
+        },
+        "medicalHistory": {
+            "conditions": [
+                {
+                    "id": 1715500000000,
+                    "name": "حساسية موسمية",
+                    "diagnosedDate": "2023-04-15"
+                }
+            ],
+            "allergies": [],
+            "surgeries": []
+        },
+        "vaccinations": [
+            {
+                "id": 1715600000000,
+                "name": "تطعيم السعار",
+                "date": "2024-01-10",
+                "nextDue": "2025-01-10",
+                "vet": "د. أحمد",
+                "notes": "تم التطعيم بنجاح"
+            }
+        ],
+        "medications": [],
+        "clinicVisits": [],
+        "labResults": []
+    }
+}

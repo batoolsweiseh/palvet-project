@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Production Build
+dist/
+build/
+
+# Environment Variables
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+php_errors.log
+error.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Uploads (don't commit user uploads)
+php-backend/uploads/*
+!php-backend/uploads/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Database
+# *.sql
+*.sqlite
+*.db
+
+# Backup files
+*.bak
+*.backup
+
+# Composer
+composer.phar
+composer.lock
+
+# NPM
+package-lock.json
+yarn.lock
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Build artifacts
+*.map
+
+# Sensitive files
+php-backend/config/database.php.local
